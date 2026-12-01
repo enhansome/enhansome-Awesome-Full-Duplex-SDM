@@ -155,7 +155,7 @@
             "open_issues": 1,
             "owner": "cyChen2003",
             "repo": "duopra",
-            "stars": 182,
+            "stars": 185,
             "topics": [
               "full-duplex",
               "full-duplex-voice",
@@ -177,11 +177,11 @@
             "id": 1448137949,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-18T14:31:59Z",
+            "last_commit": "2026-12-01T09:13:17Z",
             "open_issues": 2,
             "owner": "inclusionAI",
             "repo": "Duo",
-            "stars": 251,
+            "stars": 258,
             "topics": []
           },
           "first_seen": "2026-11-16T10:57:29.833Z"
@@ -198,11 +198,11 @@
             "id": 1446277821,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T13:45:29Z",
+            "last_commit": "2026-12-01T06:49:53Z",
             "open_issues": 20,
             "owner": "adventists-ai",
             "repo": "sophon-realtime",
-            "stars": 603,
+            "stars": 660,
             "topics": [
               "apple-silicon",
               "full-duplex",
@@ -285,7 +285,7 @@
             "open_issues": 0,
             "owner": "KyuDan1",
             "repo": "MuDuSi",
-            "stars": 5,
+            "stars": 6,
             "topics": []
           },
           "first_seen": "2026-11-07T09:54:40.826Z"
@@ -302,11 +302,11 @@
             "id": 200722670,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T12:16:55Z",
-            "open_issues": 458,
+            "last_commit": "2026-12-01T20:23:50Z",
+            "open_issues": 441,
             "owner": "NVIDIA-NeMo",
             "repo": "Speech",
-            "stars": 18798,
+            "stars": 18802,
             "topics": [
               "asr",
               "deeplearning",
@@ -355,11 +355,11 @@
             "id": 1452435546,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T08:33:00Z",
+            "last_commit": "2026-12-01T08:57:25Z",
             "open_issues": 1,
             "owner": "native-bond-lab",
             "repo": "Jev-Interaction",
-            "stars": 200,
+            "stars": 210,
             "topics": [
               "conversational-ai",
               "full-duplex",
@@ -410,7 +410,7 @@
             "open_issues": 66,
             "owner": "OpenBMB",
             "repo": "MiniCPM-V",
-            "stars": 27216,
+            "stars": 27220,
             "topics": [
               "minicpm",
               "minicpm-o",
@@ -436,7 +436,7 @@
             "open_issues": 2,
             "owner": "krafton-ai",
             "repo": "Raon-Speech",
-            "stars": 134,
+            "stars": 135,
             "topics": []
           },
           "first_seen": "2026-11-07T09:54:40.826Z"
@@ -457,7 +457,7 @@
             "open_issues": 1,
             "owner": "sbintuitions",
             "repo": "DuplexCascade",
-            "stars": 55,
+            "stars": 57,
             "topics": []
           },
           "first_seen": "2026-11-07T09:54:40.826Z"
@@ -557,7 +557,7 @@
             "open_issues": 2,
             "owner": "adventists-ai",
             "repo": "duplexjev",
-            "stars": 166,
+            "stars": 169,
             "topics": [
               "full-duplex",
               "icassp2027",
@@ -622,7 +622,7 @@
             "open_issues": 9,
             "owner": "inclusionAI",
             "repo": "Realtime-Venus",
-            "stars": 308,
+            "stars": 312,
             "topics": []
           },
           "first_seen": "2026-09-22T08:26:59.726Z"
@@ -664,7 +664,7 @@
             "open_issues": 9,
             "owner": "Omni-Interaction-Gander",
             "repo": "Omni-Interaction-Agent",
-            "stars": 595,
+            "stars": 597,
             "topics": []
           },
           "first_seen": "2026-09-09T08:03:27.301Z"
@@ -702,11 +702,11 @@
             "id": 1313435339,
             "language": "JavaScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-23T10:52:29Z",
+            "last_commit": "2026-12-01T14:49:50Z",
             "open_issues": 13,
             "owner": "QwenAudio",
             "repo": "qwen-audio-agent",
-            "stars": 3307,
+            "stars": 3319,
             "topics": [
               "acp",
               "agent",
@@ -762,7 +762,7 @@
             "open_issues": 7,
             "owner": "MuyeHuang",
             "repo": "DuplexOmni",
-            "stars": 163,
+            "stars": 166,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -783,7 +783,7 @@
             "open_issues": 2,
             "owner": "HITsz-TMG",
             "repo": "Lychee-FD",
-            "stars": 178,
+            "stars": 179,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -897,7 +897,7 @@
             "open_issues": 25,
             "owner": "kyutai-labs",
             "repo": "unmute",
-            "stars": 1562,
+            "stars": 1565,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -981,7 +981,7 @@
             "open_issues": 15,
             "owner": "Soul-AILab",
             "repo": "SoulX-Duplug",
-            "stars": 338,
+            "stars": 339,
             "topics": [
               "full-duplex",
               "semantic-vad",
@@ -1033,7 +1033,7 @@
             "open_issues": 18,
             "owner": "ASLP-lab",
             "repo": "Easy-Turn",
-            "stars": 168,
+            "stars": 169,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1096,7 +1096,7 @@
             "open_issues": 74,
             "owner": "NVIDIA",
             "repo": "personaplex",
-            "stars": 12398,
+            "stars": 12405,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1117,7 +1117,7 @@
             "open_issues": 60,
             "owner": "VITA-MLLM",
             "repo": "VITA",
-            "stars": 2541,
+            "stars": 2542,
             "topics": [
               "large-multimodal-models",
               "multimodal-large-language-models",
@@ -1169,10 +1169,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-09-09T14:37:00Z",
-            "open_issues": 102,
+            "open_issues": 104,
             "owner": "kyutai-labs",
             "repo": "moshi",
-            "stars": 11621,
+            "stars": 11630,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1193,7 +1193,7 @@
             "open_issues": 28,
             "owner": "bytedance",
             "repo": "SALMONN",
-            "stars": 1580,
+            "stars": 1581,
             "topics": [
               "audio",
               "audio-processing",
@@ -1302,7 +1302,7 @@
             "open_issues": 1351,
             "owner": "facebookresearch",
             "repo": "fairseq",
-            "stars": 32209,
+            "stars": 32208,
             "topics": [
               "artificial-intelligence",
               "python",
@@ -1530,11 +1530,11 @@
             "id": 999222244,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-21T07:12:57Z",
+            "last_commit": "2026-12-01T19:10:03Z",
             "open_issues": 374,
             "owner": "sierra-research",
             "repo": "tau2-bench",
-            "stars": 2545,
+            "stars": 2554,
             "topics": [
               "ai",
               "benchmark",
@@ -1582,7 +1582,7 @@
             "open_issues": 3,
             "owner": "SesameAILabs",
             "repo": "turnbench",
-            "stars": 62,
+            "stars": 63,
             "topics": []
           },
           "first_seen": "2026-09-01T08:33:20.819Z"
@@ -1603,7 +1603,7 @@
             "open_issues": 3,
             "owner": "xkx-hub",
             "repo": "SID-bench",
-            "stars": 25,
+            "stars": 26,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1645,7 +1645,7 @@
             "open_issues": 15,
             "owner": "DanielLin94144",
             "repo": "Full-Duplex-Bench",
-            "stars": 363,
+            "stars": 364,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1666,7 +1666,7 @@
             "open_issues": 15,
             "owner": "DanielLin94144",
             "repo": "Full-Duplex-Bench",
-            "stars": 363,
+            "stars": 364,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1687,7 +1687,7 @@
             "open_issues": 15,
             "owner": "DanielLin94144",
             "repo": "Full-Duplex-Bench",
-            "stars": 363,
+            "stars": 364,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1708,7 +1708,7 @@
             "open_issues": 15,
             "owner": "DanielLin94144",
             "repo": "Full-Duplex-Bench",
-            "stars": 363,
+            "stars": 364,
             "topics": []
           },
           "first_seen": "2026-08-28T15:15:21.856Z"
@@ -1818,7 +1818,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T13:21:24.495Z",
+    "last_updated": "2026-12-01T20:49:36.991Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of full-duplex spoken dialogue models & benchmarks",
